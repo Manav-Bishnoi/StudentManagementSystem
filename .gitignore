@@ -1,0 +1,13 @@
+# Compiled Java class files
+*.class
+
+# Python helper build scripts
+generate_*.py
+__pycache__/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
